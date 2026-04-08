@@ -1,3 +1,0 @@
-telegram_bot_api:8615217528:AAFMZB5f_VSDpdIG6NYryMGWohh2_U6CVcY
-
-telegram_ID : 8794176231
